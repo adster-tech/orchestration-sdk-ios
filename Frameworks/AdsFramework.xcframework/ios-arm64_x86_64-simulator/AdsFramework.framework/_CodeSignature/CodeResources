@@ -22,47 +22,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		kNg6lveNYkguzIo2B7Bs3iCRedM=
+		lrNDjBzFcX4eCwGBbjgdi38vu5g=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		i1IfGwmq7AJcwJplM29zS6viavU=
+		UY3NkRWeK3ao8uzqwWTD86Lehr0=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		96WYL/ArCKiJAM3bFl6Rb303kbg=
+		XB/tjqyXYArpMKwun3PTpyxPXfg=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		wxk5SNB5Iiy16wS0jCIrPwbVn34=
+		W4xohYeBP8xdgJ0Z+oBd7cVXubM=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		96WYL/ArCKiJAM3bFl6Rb303kbg=
+		XB/tjqyXYArpMKwun3PTpyxPXfg=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		GAHV2KmdATNHnM7QWUsWM0z8X+Q=
+		xo4cVoeAin1G0A27D560gbDbYqY=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		i1IfGwmq7AJcwJplM29zS6viavU=
+		UY3NkRWeK3ao8uzqwWTD86Lehr0=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		LsNItT1l/7Z2bifvx5EgyyvofZ0=
+		XRKw4RGnbMHr8ALNe2CrW7IOJVc=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		x7ttXM3VMQANytt9yR63PUheQFo=
+		iMV04nJeR41u/4mz3ANOpa/Ntaw=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		LsNItT1l/7Z2bifvx5EgyyvofZ0=
+		XRKw4RGnbMHr8ALNe2CrW7IOJVc=
 		</data>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		O25a4LDgWpuhJshHzcktvOP9k7A=
+		XN8H28BrCALVvltCXvd0cPLC/SE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -115,70 +115,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZupbL3JKkgLd/MktZj8NZnaS/zOQLo2JPh08C+iTe5I=
+			QPLgLSwazTUg9d8n0eiOUv+IFyE5O42/p5pFw/cuEcM=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p/dSSIdx0D8IleOGoQXUNbeUXafvQkvrGoYEJEihlEQ=
+			NlrpDNbPdrgJ6dKJJGd1QtyPDCg6GH30RdkFVlYp1dk=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rpc19il/49UGafZFLG5qs5SDAdCB1/Lkt0BUW2F/MJU=
+			tFaoTJBPHZqgB9LGGM40/BJV13ZgtpjHSQ1AbsZsyp0=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p/dSSIdx0D8IleOGoQXUNbeUXafvQkvrGoYEJEihlEQ=
+			NlrpDNbPdrgJ6dKJJGd1QtyPDCg6GH30RdkFVlYp1dk=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GVmWXop4nD/C/3cob5B6RGv8N+MaXuJ3QmOFR9C8pxU=
+			c4pZyh00P/6aFNH2HujOaL1w6dkVIT8Tcu8y5cd+/rw=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZupbL3JKkgLd/MktZj8NZnaS/zOQLo2JPh08C+iTe5I=
+			QPLgLSwazTUg9d8n0eiOUv+IFyE5O42/p5pFw/cuEcM=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iwerr7hYwzOpJctpA1vttIRydCwSF3Z5+OFoyjfUrLA=
+			HsGHNZCRmYxMGNcecU8Eqt4nYDBONcepOV0GpZ4rmEU=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Xv7X0IMQ8nDE+w11epGh1zYWqx1vpWav+z0imSSGeMU=
+			1VYq5CLDE9kYdcRH9NOinhBQjAQ4r9GSEGy5C205xrs=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iwerr7hYwzOpJctpA1vttIRydCwSF3Z5+OFoyjfUrLA=
+			HsGHNZCRmYxMGNcecU8Eqt4nYDBONcepOV0GpZ4rmEU=
 			</data>
 		</dict>
 		<key>Modules/AdsFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			33eqoiR5cRxGo5jozuo66fhbItTuyzJIdNRwtvsJwJY=
+			tQsMkrv8jDnDhqBi1DcOYM4EFiXabUug2k6AzSa17G4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -163,6 +163,7 @@ public struct AdapterStatus {
 }
 public struct AdError : Swift::Error {
   public let description: Swift::String?
+  public let errorCode: Swift::Int?
 }
 public protocol MediaionAdEventDelegate : AnyObject {
   func recordClick()
@@ -259,7 +260,9 @@ public typealias AdSterInitializationCompletionHandler = ([AdsFramework::Adapter
 }
 public struct AdRequestConfiguration {
   public init(placement: Swift::String, viewController: UIKit::UIViewController? = nil, publisherProvidedId: Swift::String? = nil, customTargetingValues: [Swift::String : [Swift::String]] = [:], adaptiveAdWidth: Swift::Int? = nil, adaptiveAdHeight: Swift::Int? = nil, adaptiveType: Swift::String? = nil, yieldGroupBidPriceRange: Swift::String? = nil, collapsiblePlacement: Swift::String? = nil)
+  public init(placement: Swift::String, viewController: UIKit::UIViewController? = nil, publisherProvidedId: Swift::String? = nil, customTargetingValues: [Swift::String : [Swift::String]] = [:], adaptiveAdWidth: Swift::Int? = nil, adaptiveAdHeight: Swift::Int? = nil, adaptiveType: Swift::String? = nil, yieldGroupBidPriceRange: Swift::String? = nil, collapsiblePlacement: Swift::String? = nil, contentUrl: Swift::String?)
   public init(placement: Swift::String, viewController: UIKit::UIViewController? = nil, publisherProvidedId: Swift::String? = nil, customTargetingValues: [Swift::String : Swift::String], adaptiveAdWidth: Swift::Int? = nil, adaptiveAdHeight: Swift::Int? = nil, adaptiveType: Swift::String? = nil, yieldGroupBidPriceRange: Swift::String? = nil, collapsiblePlacement: Swift::String? = nil)
+  public init(placement: Swift::String, viewController: UIKit::UIViewController? = nil, publisherProvidedId: Swift::String? = nil, customTargetingValues: [Swift::String : Swift::String], adaptiveAdWidth: Swift::Int? = nil, adaptiveAdHeight: Swift::Int? = nil, adaptiveType: Swift::String? = nil, yieldGroupBidPriceRange: Swift::String? = nil, collapsiblePlacement: Swift::String? = nil, contentUrl: Swift::String?)
 }
 public enum CollapsiblePlacement {
   public static let top: Swift::String
@@ -336,10 +339,19 @@ public protocol MediationBannerAd : AdsFramework::Ad {
   var view: UIKit::UIView? { get }
   var eventDelegate: (any AdsFramework::MediationBannerAdEventDelegate)? { get set }
 }
-public protocol MediationCarouselBannerAd : AdsFramework::Ad {
+public struct CarouselCardInfo : Swift::Equatable {
+  public let source: Swift::String?
+  public let adUnitId: Swift::String?
+  public init(source: Swift::String?, adUnitId: Swift::String?)
+  public static func == (a: AdsFramework::CarouselCardInfo, b: AdsFramework::CarouselCardInfo) -> Swift::Bool
+}
+public protocol MediationCarouselAd : AdsFramework::Ad {
+  var cardInfo: [AdsFramework::CarouselCardInfo] { get }
+}
+public protocol MediationCarouselBannerAd : AdsFramework::MediationCarouselAd {
   var ads: [any AdsFramework::MediationBannerAd] { get }
 }
-public protocol MediationCarouselNativeAd : AdsFramework::Ad {
+public protocol MediationCarouselNativeAd : AdsFramework::MediationCarouselAd {
   var ads: [any AdsFramework::MediationNativeAd] { get }
 }
 public protocol MediationInterstitialAd : AdsFramework::Ad {
@@ -444,11 +456,31 @@ public protocol MediationNativeCustomFormatAdGAM {
   func getImage(for assetName: Swift::String) -> GoogleMobileAds::NativeAdImage?
   func getDisplayOpenMeasurement() -> GoogleMobileAds::DisplayAdMeasurement?
 }
-public protocol MediationCarouselCustomNativeAd : AdsFramework::Ad {
+public protocol MediationCarouselCustomNativeAd : AdsFramework::MediationCarouselAd {
   var ads: [any AdsFramework::MediationNativeCustomFormatAd] { get }
 }
-public protocol MediationCarouselNativeRewardAd : AdsFramework::Ad {
+public protocol MediationCarouselNativeRewardAd : AdsFramework::MediationCarouselAd {
   var ads: [any AdsFramework::MediationNativeRewardAd] { get }
+}
+extension AdsFramework::MediationCarouselBannerAd {
+  public var cardInfo: [AdsFramework::CarouselCardInfo] {
+    get
+  }
+}
+extension AdsFramework::MediationCarouselNativeAd {
+  public var cardInfo: [AdsFramework::CarouselCardInfo] {
+    get
+  }
+}
+extension AdsFramework::MediationCarouselCustomNativeAd {
+  public var cardInfo: [AdsFramework::CarouselCardInfo] {
+    get
+  }
+}
+extension AdsFramework::MediationCarouselNativeRewardAd {
+  public var cardInfo: [AdsFramework::CarouselCardInfo] {
+    get
+  }
 }
 indirect public enum NativeRewardValue : Swift::Codable, Swift::Equatable {
   case string(Swift::String)
